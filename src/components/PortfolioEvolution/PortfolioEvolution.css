@@ -1,37 +1,23 @@
 .portfolio-section{
-
     margin-top:60px;
-
     text-align:center;
-
 }
 
 .portfolio-section h2{
-
     font-size:38px;
-
     color:#111827;
-
     margin-bottom:10px;
-
 }
 
 .portfolio-section>p{
-
     color:#6b7280;
-
     margin-bottom:45px;
 
 }
 
 .portfolio-grid{
-
     display:grid;
-
     grid-template-columns:
-
     repeat(auto-fit,minmax(300px,1fr));
-
     gap:30px;
-
 }

@@ -175,21 +175,6 @@ Through this project, I learned:
 
 ---
 
-# 🚀 Future Enhancements
-
-- Dark / Light Theme
-- Download Resume
-- Theme Customizer
-- Animated Typing Effect
-- GitHub Statistics
-- Dynamic Portfolio Data
-- QR Code Support
-- Internationalization
-- Contact Form
-- Backend Integration
-
----
-
 # 🤝 Contributing
 
 Contributions, suggestions, and improvements are always welcome.
@@ -216,7 +201,9 @@ https://github.com/charanepuri/profile-card-react
 
 **Live Demo**
 
-(Add your deployed URL here)
+[Live Link || NETLIFY](https://charan-teja-profile-card.netlify.app/)
+
+[Live Link|| VERCEL](https://profile-card-alpha-khaki.vercel.app/)
 
 ---
 
